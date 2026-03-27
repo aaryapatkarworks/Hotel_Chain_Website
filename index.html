@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hotel Chain System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+     <header>
+            <div class="logo">
+                <h1>ELITE</h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="dining.html">Dining</a></li>
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="signup.php">Sign Up</a></li>
+                    <li><a href="abtus.html">About Us</a></li>
+                </ul>
+            </nav>
+        </header>
+        <main>
+            <section class="banner" style="background-image: url('http://localhost/wordpress/wp-content/uploads/2024/10/65046bf150d1abb7e5911702_x-65046bcfdc4f0.webp');">
+                <h2>ELITE </h2>
+                <p>Your perfect stay awaits.</p>
+
+            </section>
+
+            <section class="search">
+                <h3>Book Your Stay</h3>
+                <form action="#">
+                    <label for="where">Where:</label>
+                    <input type="text" id="where" name="where" required>
+
+                    <label for="when">When:</label>
+                    <input type="date" id="when" name="when" required>
+
+                    <label for="time">Time:</label>
+                    <input type="time" id="time" name="time" required>
+
+                    <label for="hotels">Hotels:</label>
+                    <select id="hotels" name="hotels">
+                        <option value="hotel1">Hotel 1</option>
+                        <option value="hotel2">Hotel 2</option>
+                        <option value="hotel3">Hotel 3</option>
+                    </select>
+
+                    <button type="submit">Book Now</button>
+                </form>
+            </section>
+            <script src="script.js"></script>
+        </main>
+        <footer>
+            <p>&copy; 2024 Hotel Chain</p>
+        </footer>
+</body>
+
+</html>
